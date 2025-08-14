@@ -1,0 +1,264 @@
+.activationBody {
+  background-color: #dedede;
+  min-height: 100vh;
+}
+
+.activationBody.mpesa{
+  background-color: #dedede;
+}
+
+.activationMain {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(20px, 1.5vw, 1.5vw);
+  width: clamp(200px, 70%, 70%);
+  margin: 0 auto;
+  padding: clamp(20px, 1.5vw, 1.5vw);
+  background-color: white;
+  height: fit-content;
+  justify-content: space-between;
+  border-radius: clamp(12px, 1.5vw, 1.5vw);
+  margin-bottom: clamp(50px, 4vw, 4vw);
+}
+
+.activationMain.mpesa {
+  width: clamp(200px, 50%, 50%);
+}
+
+.activationMain header .activationHead {
+  display: flex;
+  gap: clamp(10px, .8vw, .8vw);
+  justify-content: space-between;
+}
+
+.activationMain header .activationHead h1 {
+  color: #065577;
+  font-size: clamp(23px, 1.7vw, 1.7vw);
+}
+
+.activationMain header .activationHead h1.mpesa {
+  font-size: clamp(25px, 1.9vw, 1.9vw);
+}
+.activationMain header h3 {
+  color: #898888;
+  font-size: clamp(18px, 1.2vw, 1.2vw);
+}
+
+.activationMain header .activationHead img {
+  height: clamp(60px, 5vw, 5vw);
+}
+
+.activationMain header .activationHead img.mpesa {
+  background-color: #0f0f0f;
+}
+
+.activationMain main {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(20px, 1.5vw, 1.5vw);
+}
+
+.activationMain main .activation-details {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(10px, .8vw, .8vw);
+}
+
+.activationMain main .activation-details p {
+  font-size: clamp(18px, 1.3vw, 1.3vw);
+}
+
+.activationMain main .activation-details p.activationInfoP {
+  color: #ff8c00;
+  font-weight: bold;
+}
+
+.activationMain main h4 {
+  color: #065577;
+  font-size: clamp(16px, 1.3vw, 1.3vw);
+  margin-bottom: clamp(10px, .8vw, .8vw);
+}
+
+.activationMain main p.errorMessage {
+  color: red;
+  font-size: clamp(14px, 1.2vw, 1.2vw);
+  margin-bottom: clamp(10px, .8vw, .8vw);
+}
+
+.activationMain main form {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  gap: clamp(10px, .8vw, .8vw);
+  font-size: clamp(15px, 1.25vw, 1.25vw);
+}
+
+.activationMain main form label, .activationMain main form input, .activationMain main form button {
+  cursor: pointer;
+  font-size: clamp(15px, 1.25vw, 1.25vw);
+}
+
+/* Hide the default radio button */
+input[type="radio"] {
+  display: none;
+} 
+.custom-radio {
+  display: inline-block;
+  position: relative;
+  cursor: pointer;
+  font-size: 20px;
+  padding-left: 30px;
+  margin-right: 15px;
+  user-select: none;
+}
+
+/* Create the circle */
+.custom-radio::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  height: clamp(14px, 1.1vw, 1.1vw); /* Adjust size here */
+  width: clamp(14px, 1.1vw, 1.1vw);  /* Adjust size here */
+  background-color: #fff;
+  border: clamp(1px, .085vw, .085vw) solid #0f0f0f;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+}
+
+/* Checked state: show inner dot */
+input[type="radio"]:checked + .custom-radio::before {
+  background-color: #0fa0df;
+}
+
+.activationMain main .activationWlcmMessage {
+  margin: clamp(10px, .8vw, .8vw) 0;
+  font-size: clamp(18px, 1.3vw, 1.3vw);
+}
+
+.activationMain main .paymentSuccessful, .activationMain main .processingPayment {
+  width: 80%;
+  color: green;
+  font-size: clamp(18px, 1.3vw, 1.3vw);
+}
+
+.activationMain main .processingPayment {
+  color: #898888;
+}
+
+.activationMain main .paymentSuccessful span {
+  background-color: #ff8c00;
+  color: white;
+  cursor: pointer;
+  display: inline-block;
+  padding: clamp(9px, .7vw, .7vw);
+  border-radius: clamp(6px, .4vw, .4vw);
+}
+
+.activationMain main .paymentSuccessful span:hover {
+  opacity: .875;
+}
+
+.activationMain main form button, .activationMain main button.userActivationButton {
+  background-color: green;
+  border: none;
+  border-radius: clamp(10px, .8vw, .8vw);
+  width: fit-content;
+  padding: clamp(9px, .7vw, .7vw);
+  color: white;
+  font-size: clamp(16px, 1.25vw, 1.25vw);
+  margin-top: clamp(20px, 1.6vw, 1.6vw);
+  width: clamp(150px, 11.2vw, 11.2vw);
+}
+
+.activationMain main form button.mpesa {
+  min-width: clamp(100px, 50%, 50%);
+  margin: clamp(30px, 2vw, 2vw) 0 0 0;
+  border-radius: 0;
+  background-color: #065577;
+  font-weight: 550;
+  font-size: clamp(18px, 1.3vw, 1.3vw);
+}
+
+.activationMain main button.userActivationButton {
+  background-color: #ff8c00;
+  cursor: pointer;
+  margin: clamp(5px, .35vw, .35vw) 0;
+}
+
+.activationMain main button.userActivationButton:active {
+  background-color: green;
+}
+
+.activationMain main button.userActivationButton:hover {
+  opacity: .85;
+}
+
+.activationMain main form button:hover {
+  opacity: 0.85;
+}
+
+.mpesaLower {
+  display: flex;
+  gap: clamp(20px, 1.4vw, 1.4vw);
+  flex-direction: column;font-weight: 550;
+  font-size: clamp(18px, 1.3vw, 1.3vw);
+  margin: clamp(30px, 2vw, 2vw) 0 clamp(-30px, -2vw, -2vw) 0;
+}
+
+.mpesaLower .or-divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  font-size: clamp(18px, 1.3vw, 1.3vw);
+  color: #898888;
+  margin: clamp(20px, 1.4vw, 1.4vw) 0;
+}
+
+.mpesaLower .or-divider::before,
+.mpesaLower .or-divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: clamp(1px, .1vw, .1vw) solid #ccc;
+  margin: 0 clamp(10px, .8vw, .8vw);
+}
+
+.activationMain .mpesaLower a {
+  color: white;
+  text-decoration: none;
+  background-color: #0f0f0f;
+  text-align: center;
+  padding: clamp(10px, .8vw, .8vw);
+  transition: all .3s ease;
+}
+
+.activationMain .mpesaLower a.dashboard {
+  background-color: purple;
+}
+
+.activationMain .mpesaLower a:hover {
+  opacity: .875;
+}
+
+.activationMain .activationFooter{
+  margin-top: clamp(50px, 4vw, 4vw); 
+}
+
+.activationMain .activationFooter a {
+  text-decoration: none;
+  color: #ff8c00;
+  font-weight: bold;
+  font-size: clamp(15px, 1.25vw, 1.25vw);
+}
+
+@media only screen and (max-width: 640px) {
+  .activationMain main .paymentSuccessful {
+    max-width: none;
+    width: 100%;
+  }
+
+  .activationMain, .activationMain.mpesa {
+    width: clamp(200px, 80%, 80%);
+  }
+}

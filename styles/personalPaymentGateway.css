@@ -1,0 +1,261 @@
+body {
+  padding-top: 100px;
+  height: fit-content;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.payContainer {
+  display: flex;
+  width: 70%;
+  margin: 0 auto;
+  border: clamp(1px, .1vw, .1vw) solid #dedede;
+  border-radius: clamp(12px, 1.1vw, 1.1vw);
+  margin-bottom: 50px;
+  overflow: hidden;
+}
+
+.payContainer .kushoto {
+  width: 25%;
+  font-weight: bold;
+}
+
+.payContainer .kushoto p {
+  padding: clamp(30px, 2.2vw, 2.2vw) clamp(20px, 1.6vw, 1.6vw);
+}
+
+.payContainer hr {
+  border: clamp(1px, .1vw, .1vw) solid #dedede;
+  margin: 0 15px;
+}
+
+.methods {
+  padding: clamp(10px, .8vw, .8vw) 0;
+}
+
+.methods div {
+  padding: clamp(7px, .65vw, .65vw) clamp(20px, 1.6vw, 1.6vw);
+  cursor: pointer;
+  font-size: clamp(15px, 1.3vw, 1.3vw);
+}
+
+.methods div.active {
+  color: #ff8c00;
+}
+
+.methods div:hover {
+  box-shadow: 0 0 clamp(6px, .5vw, .5vw) rgba(48, 47, 47, 0.9);
+}
+
+.methods div::after {
+  content: '';
+  display: inline-block;
+  color: #ff8c00;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: clamp(4px, .34vw, .34vw) 0 clamp(4px, .34vw, .34vw) clamp(4px, .34vw, .34vw);
+  border-left-color: var(--fondy-success);
+  margin-left: clamp(10px, .8vw, .8vw);
+}
+
+.payContainer .fa-solid {
+  margin-right: clamp(10px, .8vw, .8vw);
+  font-size: clamp(20px, 1.6vw, 1.6vw);
+  color: #898888;
+}
+
+.payContainer .katikati {
+  width: 50%;
+  border-right: clamp(1px, .1vw, .1vw) solid #dedede;
+  border-left: clamp(1px, .1vw, .1vw) solid #dedede;
+  height: 100%;
+}
+.payContainer .katikati p {
+  text-align: left;
+}
+
+.payContainer .katikati a {
+ width: 100%;
+ padding: clamp(15px, 1.3vw, 1.3vw);
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+
+.payContainer .katikati .card-details {
+  padding: clamp(20px, 1.6vw, 1.6vw) 80px;
+}
+
+.payContainer .katikati .card-details form {
+  min-width: 258px;
+}
+
+.payContainer .katikati .card-details .c-number {
+  width: 100%;
+  border: clamp(1px, .1vw, .1vw) solid #898888;
+  border-radius: clamp(3px, .27vw, .27vw);
+  padding: 0 clamp(12px, 1.1vw, 1.1vw);
+  margin-top: clamp(10px, .8vw, .8vw);
+  height: clamp(50px, 3.8vw, 3.8vw);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-details input {
+  border: none;
+  border-radius: clamp(3px, .27vw, .27vw);
+  outline: none;
+}
+
+.payContainer .katikati .card-details .c-number .fa-solid {
+  margin: 0;
+}
+
+.payContainer .katikati .card-details .c-details {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  margin: clamp(20px, 1.6vw, 1.6vw) 0;
+}
+
+.payContainer .katikati .card-details .cc-exp {
+  border: clamp(1px, .1vw, .1vw) solid #898888;
+  border-radius: clamp(3px, .27vw, .27vw);
+  height: clamp(50px, 3.8vw, 3.8vw);
+  margin-top: clamp(10px, .8vw, .8vw);
+  padding: clamp(12px, 1.1vw, 1.1vw);
+  width: 150px;
+}
+
+.card-details .cvv-box {
+  border: clamp(1px, .1vw, .1vw) solid #898888;
+  margin-top: clamp(10px, .8vw, .8vw);
+  padding: clamp(12px, 1.1vw, 1.1vw);
+  height: clamp(50px, 3.8vw, 3.8vw);
+  border-radius: clamp(3px, .27vw, .27vw);
+  display: flex;
+  justify-content: space-between;
+  width: 100px;
+}
+
+.card-details .cc-cvv {
+  width: 60px;
+}
+
+.card-details .email input {
+  width: 100%;
+  border: clamp(1px, .1vw, .1vw) solid #898888;
+  border-radius: clamp(3px, .27vw, .27vw);
+  padding: clamp(12px, 1.1vw, 1.1vw);
+  height: clamp(50px, 3.8vw, 3.8vw);
+  margin-top: clamp(10px, .8vw, .8vw);
+} 
+
+.payContainer .kulia {
+  width: 25%;
+}
+
+.payContainer .kulia p {
+  padding: clamp(30px, 2.2vw, 2.2vw) clamp(20px, 1.6vw, 1.6vw);
+  font-weight: bold;
+}
+
+.payContainer .kulia .details {
+  padding: clamp(20px, 1.6vw, 1.6vw) clamp(20px, 1.6vw, 1.6vw);
+}
+
+.payContainer .kulia .details div{
+  padding: clamp(3px, .27vw, .27vw) 0; 
+}
+
+.payContainer .kulia .details .orderDesc {
+  font-weight: bold;
+}
+
+.payContainer .kulia a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(15px, 1.3vw, 1.3vw);
+}
+
+.payContainer .kulia a img {
+  height: 5vh;
+}
+
+button {
+  width: 100%;
+  border: none;
+  height: clamp(40px, 3.2vw, 3.2vw);
+  margin-top: clamp(30px, 2.2vw, 2.2vw);
+  font-size: clamp(18px, 1.3vw, 1.3vw);
+  color: white;
+  background: #005d00;
+}
+
+button:hover {
+  opacity: .87;
+  background: #0f0f0f;
+  cursor: pointer;
+}
+
+@media (max-width: 970px) {
+  .payContainer {
+    width: 98%;
+  }
+}
+
+@media (min-width: 971px) {
+  .payContainer {
+    width: 90%;
+  }
+}
+
+@media (max-width: 1100px) {
+  .payContainer {
+    width: 98%;
+  }
+}
+
+@media (min-width: 1101px) {
+  .payContainer {
+    width: 70%;
+  }
+}
+
+@media (max-width: 890px) {
+  .payContainer {
+    width: 70%;
+    flex-direction: column;
+  }
+
+  .payContainer .kushoto {
+    width: 100%;
+  }
+
+  .payContainer .katikati {
+    width: 100%;
+    text-align: center;
+  }
+
+  .payContainer .katikati .card-details {
+    padding: clamp(20px, 1.6vw, 1.6vw) 0;
+    width: 70%;
+    margin: 0 auto;
+  }
+
+  .payContainer .kulia {
+    width: 100%;
+  }
+}
+
+@media (max-width: 530px) {
+  .payContainer {
+    width: 92%;
+  }
+}
